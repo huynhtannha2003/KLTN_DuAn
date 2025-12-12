@@ -1,0 +1,99 @@
+@import "../../styles/common.scss";
+
+.header-container {
+  z-index: 99;
+  display: flex;
+  justify-content: space-between;
+  background-color: $colormain;
+  color: $common-text-color;
+  height: 40px;
+  position: relative;
+
+  .btn-logout {
+    color: $common-text-color;
+    line-height: 40px;
+    height: 40px;
+    padding: 0 10px;
+    &:hover {
+      background-color: darken($colormain, 5);
+    }
+    i {
+      font-size: $base-size + 1px;
+    }
+  }
+
+  .btn-manage {
+    color: $common-text-color;
+    line-height: 40px;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.18s, transform 0.12s;
+
+    &:hover {
+      background-color: rgba(255,255,255,0.04);
+      transform: translateY(-2px);
+    }
+
+    i {
+      font-size: $base-size + 1px;
+    }
+  }
+
+  .languages {
+    display: flex;
+    align-items: center;
+
+    .welcome {
+      margin-right: 10px;
+    }
+
+    .language-en {
+      margin-right: 15px;
+      margin-left: 10px;
+      cursor: pointer;
+
+      &.active {
+        opacity: 1;
+        color: #30d663;
+      }
+    }
+
+    .language-vi {
+      cursor: pointer;
+
+      &.active {
+        opacity: 1;
+        color: orange;
+      }
+    }
+
+    .btn-manage-visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      margin-left: 8px;
+      background: linear-gradient(90deg, #007bff, #6f42c1);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+
+      i {
+        font-size: 14px;
+      }
+
+      &:hover {
+        transform: translateY(-2px);
+      }
+    }
+  }
+
+}

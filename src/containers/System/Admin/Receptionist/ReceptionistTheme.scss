@@ -1,0 +1,224 @@
+/* Receptionist Theme - Enhanced Colors and Animations */
+
+/* Global animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 53%, 80%, 100% {
+    transform: translate3d(0,0,0);
+  }
+  40%, 43% {
+    transform: translate3d(0, -8px, 0);
+  }
+  70% {
+    transform: translate3d(0, -4px, 0);
+  }
+  90% {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+/* Enhanced page transitions */
+.manage-patient-container {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.table-manage-patient {
+  animation: slideInRight 0.8s ease-out;
+}
+
+/* Status badges with colors */
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  
+  &.status-unconfirmed {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef5350;
+  }
+  
+  &.status-confirmed {
+    background: #e8f5e8;
+    color: #2e7d32;
+    border: 1px solid #66bb6a;
+  }
+  
+  &.status-completed {
+    background: #fff3e0;
+    color: #ef6c00;
+    border: 1px solid #ffb74d;
+  }
+}
+
+/* Enhanced loading overlay */
+._loading_overlay_wrapper {
+  ._loading_overlay_overlay {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.9) 0%, rgba(118, 75, 162, 0.9) 100%);
+    backdrop-filter: blur(10px);
+  }
+}
+
+/* Floating action buttons */
+.floating-actions {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+  
+  .fab {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    
+    &:hover {
+      transform: translateY(-3px) scale(1.1);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+    
+    &.fab-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    &.fab-success {
+      background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    }
+    
+    &.fab-info {
+      background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+    }
+  }
+}
+
+/* Enhanced tooltips */
+.tooltip-enhanced {
+  position: relative;
+  
+  &::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+  }
+  
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: 92%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: #2c3e50;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+  }
+  
+  &:hover::after,
+  &:hover::before {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* Responsive enhancements */
+@media (max-width: 768px) {
+  .manage-patient-container {
+    padding: 12px;
+    margin: 8px;
+  }
+  
+  .calendar-container {
+    padding: 12px;
+  }
+  
+  .search-add-container {
+    flex-direction: column;
+    gap: 12px;
+    
+    .search-input {
+      width: 100%;
+    }
+  }
+  
+  .floating-actions {
+    bottom: 20px;
+    right: 20px;
+    
+    .fab {
+      width: 48px;
+      height: 48px;
+      font-size: 18px;
+    }
+  }
+}
+
+/* Print styles */
+@media print {
+  .manage-patient-container {
+    background: white !important;
+    box-shadow: none !important;
+  }
+  
+  .calendar-container {
+    display: none;
+  }
+  
+  .floating-actions {
+    display: none;
+  }
+  
+  .btn {
+    display: none;
+  }
+}

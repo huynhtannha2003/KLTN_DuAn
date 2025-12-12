@@ -1,0 +1,334 @@
+{
+  "homeheader": {
+    "speciality": "Chuyên khoa",
+    "searchdoctor": "Tìm nha sĩ theo chuyên khoa",
+    "health-facility": "Cơ sở nha khoa",
+    "select-room": "Chọn phòng khám nha khoa",
+    "doctor": "Nha sĩ",
+    "select-doctor": "Chọn nha sĩ giỏi",
+    "fee": "Dịch vụ khám",
+    "check-health": "Khám răng miệng tổng quát",
+    "support": "Hỗ trợ",
+    "welcome": "Xin chào, "
+  },
+
+  "banner": {
+    "title1": "NHA KHOA HOÀNG BÌNH",
+    "title2": "CHĂM SÓC RĂNG MIỆNG HẾT MÌNH",
+    "child1": "Khám chuyên khoa nha",
+    "child2": "Tư vấn nha khoa từ xa",
+    "child3": "Khám tổng quát răng miệng",
+    "child4": "Dịch vụ tẩy trắng răng",
+    "child5": "Nắn chỉnh nha",
+    "child6": "Cấy ghép nha khoa",
+    "search": "Tìm chuyên khoa nha khoa"
+  },
+
+  "menu": {
+    "admin": {
+      "manage-user": "Người dùng",
+      "manage-doctor": "Quản lý nha sĩ",
+      "manage-admin": "Quản lý admin",
+      "crud": "CRUD user",
+      "crud-redux": "CRUD Redux",
+      "clinic": "Phòng khám",
+      "manage-clinic": "Quản lý phòng khám",
+      "specialty": "Chuyên khoa",
+      "manage-specialty": "Quản lý chuyên khoa",
+      "drug": "Thuốc",
+      "manage-drug": "Quản lý thuốc",
+      "handbook": "Cẩm nang",
+      "manage-handbook": "Quản lý cẩm nang"
+    },
+    "doctor": {
+      "manage-schedule": "Quản lý lịch khám nha",
+      "manage-patient": "Quản lý bệnh nhân khám nha"
+    }
+  },
+
+  "manage-user": {
+    "add": "Thêm mới người dùng",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "first-name": "Tên",
+    "last-name": "Họ",
+    "phone-number": "Số điện thoại",
+    "address": "Địa chỉ",
+    "gender": "Giới tính",
+    "position": "Chức danh",
+    "role": "Vai trò",
+    "image": "Ảnh đại diện",
+    "save": "Lưu người dùng",
+    "edit": "Lưu thay đổi",
+    "title": "Quản lý người dùng",
+    "update-profile": "Cập Nhật Hồ Sơ",
+    "upload": "Tải lên",
+    "choose-gender": "Chọn giới tính",
+    "confirm": "Cập nhật",
+    "cancel": "Hủy",
+    "title-create-user": "Thêm người dùng",
+    "title-edit-user": "Cập nhật người dùng",
+    "btn-update": "Cập nhật",
+    "btn-create": "Thêm",
+    "edit-password": "Cập nhật mật khẩu",
+    "current-password": "Mật khẩu hiện tại",
+    "new-password": "Mật khẩu mới",
+    "confirm-password": "Xác nhận mật khẩu",
+    "status": "Trạng thái",
+    "restore-user": "Khôi phục người dùng"
+  },
+
+  "profile-setting": {
+    "my-account": "Tài khoản",
+    "name": "Tên",
+    "gender": "Giới tính",
+    "phone": "Số điện thoại",
+    "address": "Địa chỉ",
+    "password": "Mật khẩu",
+    "btn-edit-profile": "Cập nhật hồ sơ",
+    "breadcrumb-home": "Trang chủ",
+    "breadcrumb-settings": "Thiết lập",
+    "profile": "Hồ sơ",
+    "medical-history": "Lịch sử khám nha",
+    "booking-history": "Lịch sử đặt lịch",
+    "invoices": "Hóa đơn"
+  },
+
+  "homepage": {
+    "outstanding-doctor": "Nha sĩ nổi bật tuần qua",
+    "outstanding-medical-facility": "Phòng khám nha khoa nổi bật",
+    "more-infor": "Xem thêm",
+    "specialty-popular": "Chuyên khoa nha phổ biến",
+    "media-talk-about-kien-duc": "Truyền thông",
+    "media-talk-about-kien-duc-content": "Chúng tôi tự hào là một địa chỉ nha khoa uy tín được nhiều khách hàng tin tưởng, với nhiều năm kinh nghiệm trong việc điều trị và chăm sóc sức khỏe răng miệng. Đội ngũ bác sĩ và y tá tận tâm kết hợp với công nghệ tiên tiến giúp chẩn đoán chính xác, điều trị hiệu quả và đảm bảo tính thẩm mỹ cao. Mục tiêu của chúng tôi không chỉ là cung cấp dịch vụ chất lượng, mà còn đem lại sự thoải mái, tin tưởng và hài lòng lâu dài cho mỗi khách hàng.",
+    "footer-infor": "Huỳnh Võ Tuấn Linh. Để biết thêm thông tin, vui lòng truy cập facebook của tôi",
+    "footer-infor-click-here": "Nhấp"
+  },
+
+  "menu-homeheader": {
+    "homepage": "Trang chủ",
+    "login": "Đăng nhập",
+    "forgot-password": "Quên mật khẩu",
+    "sign-up": "Đăng ký",
+    "profile": "Hồ sơ",
+    "logout": "Đăng xuất"
+  },
+
+  "manage-schedule": {
+    "title": "Quản lý lịch khám nha của nha sĩ",
+    "choose-doctor": "Chọn nha sĩ",
+    "choose-date": "Chọn ngày",
+    "save": "Lưu thông tin"
+  },
+
+  "patient": {
+    "detail-doctor": {
+      "schedule": "Lịch khám",
+      "no-schedule": "Nha sĩ không có lịch hẹn trong thời gian này",
+      "choose": "Chọn ",
+      "book-free": " và đặt lịch (miễn phí)"
+    },
+    "extra-infor-doctor": {
+      "text-address": "ĐỊA CHỈ PHÒNG KHÁM",
+      "price": "Giá khám: ",
+      "detail": "Xem chi tiết",
+      "payment": "Người bệnh có thể thanh toán qua các hình thức:",
+      "hide-price": "Ẩn bảng giá"
+    },
+    "booking-modal": {
+      "title": "Thông tin đặt lịch khám nha",
+      "patientName": "Tên bệnh nhân",
+      "phoneNumber": "Số điện thoại",
+      "email": "Địa chỉ email",
+      "address": "Địa chỉ liên lạc",
+      "reason": "Lý do khám",
+      "birthday": "Ngày sinh",
+      "gender": "Giới tính",
+      "btnConfirm": "Xác nhận",
+      "btnCancel": "Hủy",
+      "priceBooking": "Miễn phí đặt lịch",
+      "price": "Giá khám: "
+    },
+    "invoices": {
+      "title": "Danh sách hóa đơn",
+      "date": "Ngày khám",
+      "doctor": "Nha sĩ",
+      "specialty": "Chuyên khoa",
+      "total": "Tổng tiền",
+      "actions": "Thao tác",
+      "view": "Xem",
+      "print": "In",
+      "no-data": "Chưa có hóa đơn nào",
+      "detail-title": "Chi tiết hóa đơn",
+      "patient-info": "Thông tin bệnh nhân",
+      "treatment-info": "Thông tin khám bệnh"
+    }
+  },
+
+  "manage-patient": {
+    "title": "QUẢN LÝ BỆNH NHÂN NHA KHOA",
+    "choose-date": "Chọn ngày khám",
+    "examination-time": "Thời gian khám",
+    "patient-name": "Tên bệnh nhân",
+    "address": "Địa chỉ",
+    "phone-number": "Số điện thoại",
+    "gender": "Giới tính",
+    "reason": "Lý do khám",
+    "actions": "Hành động",
+    "send-prescriptions": "Gửi đơn điều trị",
+    "create-prescriptions": "Tạo đơn điều trị",
+    "view-prescription": "Xem đơn thuốc",
+    "cancel": "Hủy",
+    "payment-method": "Phương thức thanh toán",
+    "patient-info": "Thông tin bệnh nhân",
+    "total-amount": "Tổng tiền",
+    "select-payment-method": "Chọn phương thức thanh toán",
+    "cash-payment": "Thanh toán tiền mặt",
+    "vnpay-payment": "Thanh toán VNPay (ATM/Visa/MasterCard)",
+    "confirm-payment": "Xác nhận thanh toán",
+    "prescription": "Đơn thuốc",
+    "view": "Xem",
+    "send-prescriptions-to-patients": "Gửi đơn điều trị cho bệnh nhân",
+    "email-patient": "Email bệnh nhân",
+    "select-the-prescription-file": "Chọn file đơn điều trị",
+    "there-is-a-pre-created-prescription-file": "Đã có file đơn điều trị tạo trước đó",
+    "choose-other-file": "Chọn file khác",
+    "send": "Gửi",
+    "download": "Tải xuống",
+    "status": "Trạng thái",
+    "view-details": "Xem chi tiết",
+    "doctor": "Nha sĩ",
+    "search": "Tìm kiếm",
+    "add-new": "Thêm mới",
+    "update": "Cập nhật"
+  },
+
+  "medical-history": {
+    "title": "Lịch sử khám nha khoa",
+    "filters": "Bộ lọc",
+    "from-date": "Từ ngày",
+    "to-date": "Đến ngày",
+    "apply": "Áp dụng",
+    "reset": "Cài lại",
+    "date-examination": "Ngày khám",
+    "reason": "Lý do khám",
+    "doctor": "Nha sĩ khám",
+    "prescription": "Đơn thuốc",
+    "doctor-advice": "Lời dặn của nha sĩ",
+    "receipt": "Hóa đơn"
+  },
+
+  "manage-patient-user": {
+    "title": "Quản lý lịch hẹn",
+    "confirm": "Đồng ý",
+    "cancel": "Từ chối",
+    "update": "Cập nhật"
+  },
+
+  "booking-list": {
+    "title": "Lịch sử đặt lịch nha khoa",
+    "filters": "Bộ lọc",
+    "from-date": "Từ ngày",
+    "to-date": "Đến ngày",
+    "apply": "Áp dụng",
+    "reset": "Cài lại",
+    "date-booking": "Ngày đặt lịch",
+    "patient-name": "Tên bệnh nhân",
+    "reason": "Lý do khám",
+    "doctor": "Nha sĩ",
+    "status": "Trạng thái",
+    "action": "Thao tác",
+    "cancel": "Hủy đặt lịch"
+  },
+
+  "admin-dashboard": {
+    "dashboard": {
+      "greeting": "Xin chào ADMIN",
+      "weekly-revenue": "Doanh thu tuần này",
+      "new-users": "Người dùng mới",
+      "total-health-appointment-done": "Tổng ca khám nha thành công",
+      "total-doctors": "Tổng số nha sĩ",                                                                                                              
+      "top-3-doctors-with-the-highest-revenue-of-the-year":
+        "3 nha sĩ doanh thu cao nhất năm",
+      "top-4-vip-patients": "4 bệnh nhân VIP",
+      "monthly-revenue-specialty":
+        "Xếp hạng doanh thu theo tháng của các dịch vụ"
+    }
+  },
+
+  "login": {
+    "login": "Đăng nhập",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "forgot-password": "Quên mật khẩu",
+    "sign-up": "Đăng ký",
+    "or-login-with": "Hoặc đăng nhập với",
+    "firstname": "Tên",
+    "lastname": "Họ",
+    "address": "Địa chỉ",
+    "retrieve": "Lấy lại"
+  }
+
+  ,
+  "admin": {
+    "manage-doctor": {
+      "title": "Quản lý thông tin nha sĩ",
+      "update-title": "Cập nhật thông tin nha sĩ",
+      "select-doctor": "Chọn nha sĩ",
+      "intro": "Giới thiệu",
+      "add": "Tạo thông tin",
+      "save": "Lưu thông tin",
+      "price": "Phí khám",
+      "payment": "Thanh toán",
+      "province": "Tỉnh/Thành",
+      "nameClinic": "Tên phòng khám",
+      "hospital": "Bệnh viện/Răng hàm mặt",
+      "addressClinic": "Địa chỉ phòng khám",
+      "note": "Ghi chú",
+      "specialty": "Chuyên khoa",
+      "select-clinic": "Chọn phòng khám",
+      "name": "Tên",
+      "position": "Chức danh",
+      "specialty-head": "Chuyên khoa"
+    },
+    "manage-clinic": {
+      "title-create": "Thêm phòng khám",
+      "title-edit": "Chỉnh sửa phòng khám",
+      "hospital-name": "Tên phòng khám",
+      "hospital-avatar": "Ảnh đại diện phòng khám",
+      "hospital-address": "Địa chỉ phòng khám",
+      "name": "Tên",
+      "image": "Ảnh",
+      "address": "Địa chỉ"
+    },
+    "manage-specialty": {
+      "manage-specialty": "Quản lý chuyên khoa",
+      "title-create": "Thêm chuyên khoa",
+      "specialty-name": "Tên chuyên khoa",
+      "specialty-avatar": "Ảnh chuyên khoa",
+      "title-edit": "Chỉnh sửa chuyên khoa",
+      "image": "Ảnh",
+      "name": "Tên"
+    },
+    "manage-drug": {
+      "title": "Quản lý thuốc",
+      "drug-name": "Tên thuốc",
+      "name-drug": "Tên thuốc",
+      "enter-name-drug": "Nhập tên thuốc",
+      "title-create": "Thêm thuốc mới",
+      "title-edit": "Chỉnh sửa thuốc",
+      "create-drugs": "Tạo thuốc",
+      "edit-drug": "Chỉnh sửa thuốc",
+      "update": "Cập nhật",
+      "create": "Tạo",
+      "btn-create": "Tạo",
+      "create-prescription": "Tạo đơn thuốc",
+      "email-patient": "Email bệnh nhân",
+      "name-patient": "Tên bệnh nhân",
+      "prescription": "Đơn thuốc",
+      "drug-list": "Danh sách thuốc",
+      "more-descriptive-information": "Thông tin mô tả chi tiết"
+    }
+  }
+
+}

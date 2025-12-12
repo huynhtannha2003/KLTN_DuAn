@@ -1,0 +1,44 @@
+// Nút Load more
+.btn-load-more {
+  background: #45c3d2;   // cùng màu với hover specialty
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: darken(#45c3d2, 10%);
+    transform: translateY(-2px);
+  }
+}
+
+// Nút More Information
+.btn-more-info {
+  background: #45c3d2;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: darken(#45c3d2, 10%);
+  }
+}
+
+// Tiêu đề section
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  border-left: 4px solid #45c3d2; 
+  padding-left: 10px;
+}

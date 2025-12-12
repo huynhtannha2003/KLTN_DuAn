@@ -1,0 +1,162 @@
+.breadcrumb-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px 0;
+  margin-bottom: 24px;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.15);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="20" fill="url(%23grain)"/></svg>');
+    opacity: 0.3;
+  }
+
+  .breadcrumb-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .breadcrumb-nav {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    .breadcrumb-separator {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 16px;
+      font-weight: 300;
+      margin: 0 8px;
+    }
+
+    .breadcrumb-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+
+      .breadcrumb-icon {
+        font-size: 16px;
+        filter: grayscale(0.3);
+      }
+
+      .breadcrumb-link {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: all 0.2s ease;
+        padding: 4px 8px;
+        border-radius: 6px;
+
+        &:hover {
+          color: white;
+          background: rgba(255, 255, 255, 0.1);
+          transform: translateY(-1px);
+        }
+      }
+
+      .breadcrumb-text {
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        padding: 4px 8px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      &.active {
+        .breadcrumb-icon {
+          filter: none;
+          animation: pulse 2s infinite;
+        }
+      }
+    }
+  }
+
+  .page-info {
+    .page-title {
+      color: white;
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      letter-spacing: -0.5px;
+    }
+
+    .page-description {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 16px;
+      font-weight: 400;
+      margin: 0;
+      line-height: 1.5;
+    }
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .breadcrumb-container {
+    padding: 16px 0;
+    margin-bottom: 16px;
+
+    .breadcrumb-wrapper {
+      padding: 0 16px;
+    }
+
+    .breadcrumb-nav {
+      margin-bottom: 12px;
+
+      .breadcrumb-separator {
+        margin: 0 4px;
+        font-size: 14px;
+      }
+
+      .breadcrumb-item {
+        .breadcrumb-link,
+        .breadcrumb-text {
+          font-size: 13px;
+          padding: 3px 6px;
+        }
+      }
+    }
+
+    .page-info {
+      .page-title {
+        font-size: 22px;
+        margin-bottom: 6px;
+      }
+
+      .page-description {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+// Dark mode support
+@media (prefers-color-scheme: dark) {
+  .breadcrumb-container {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  }
+}

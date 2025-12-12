@@ -1,0 +1,429 @@
+.home-header-container {
+  height: 90px;
+  width: 100%;
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+
+  .home-header-content {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .left-content {
+      .header-logo {
+        background: url("../../assets/logoHead.png") center no-repeat;
+        height: 80px;
+        width: 180px;
+        background-size: contain;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border-radius: 8px;
+        padding: 4px;
+
+        &:hover {
+          transform: scale(1.05);
+          box-shadow: 0 4px 15px rgba(63, 81, 181, 0.2);
+        }
+      }
+    }
+
+    .center-content {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+
+      .menu-item {
+        font-size: 15px;
+        font-weight: 500;
+        color: #2c3e50;
+        position: relative;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        white-space: nowrap;
+
+        /* trạng thái bình thường */
+        background: transparent;
+        border: 1px solid transparent;
+
+        /* hover */
+        &:hover {
+          color: #3f51b5;
+          background: rgba(63, 81, 181, 0.08);
+          border-color: rgba(63, 81, 181, 0.2);
+          transform: translateY(-1px);
+        }
+
+        /* khi đang active (menu được chọn) */
+        &.active {
+          color: white;
+          background: linear-gradient(135deg, #3f51b5 0%, #9c27b0 100%);
+          border-color: #3f51b5;
+          box-shadow: 0 4px 12px rgba(63, 81, 181, 0.3);
+          transform: translateY(-1px);
+          
+          &::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            height: 6px;
+            background: #3f51b5;
+            border-radius: 50%;
+          }
+        }
+      }
+    }
+
+
+    .right-content {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+
+      .language-switch {
+        padding: 8px 12px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        border: 1px solid #e0e0e0;
+        color: #5a6c7d;
+        background: white;
+
+        &.active {
+          background: #3f51b5;
+          color: white;
+          border-color: #3f51b5;
+          box-shadow: 0 2px 8px rgba(63, 81, 181, 0.3);
+        }
+
+        &:hover:not(.active) {
+          background: rgba(63, 81, 181, 0.08);
+          border-color: #3f51b5;
+          color: #3f51b5;
+        }
+      }
+
+
+
+      @keyframes glowPulse {
+
+        0%,
+        100% {
+          box-shadow: 0 0 0 2px #fff, 0 0 10px rgba(0, 123, 255, 0.5);
+        }
+
+        50% {
+          box-shadow: 0 0 0 2px #fff, 0 0 18px rgba(111, 66, 193, 0.7);
+        }
+      }
+
+      .FaceBook-btn {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        color: white;
+        font-weight: 500;
+        font-size: 14px;
+        text-decoration: none;
+        background: #1877f2;
+        border: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 8px rgba(24, 119, 242, 0.3);
+
+        &:hover {
+          background: #166fe5;
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(24, 119, 242, 0.4);
+          color: white;
+          text-decoration: none;
+        }
+      }
+
+      .book-appointment-header {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        color: white;
+        font-weight: 500;
+        font-size: 14px;
+        background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 8px rgba(76, 175, 80, 0.3);
+
+        &:hover {
+          background: linear-gradient(135deg, #45a049 0%, #3d8b40 100%);
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(76, 175, 80, 0.4);
+        }
+      }
+
+      .btn-manage-visible {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);
+        color: white;
+        font-weight: 500;
+        font-size: 14px;
+        cursor: pointer;
+        border: none;
+        box-shadow: 0 2px 8px rgba(255, 152, 0, 0.3);
+        transition: all 0.3s ease;
+
+        i { font-size: 14px; }
+
+        &:hover {
+          background: linear-gradient(135deg, #f57c00 0%, #ef6c00 100%);
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(255, 152, 0, 0.4);
+        }
+      }
+
+      @keyframes gradientMove {
+        0% {
+          background-position: 0% 50%;
+        }
+
+        50% {
+          background-position: 100% 50%;
+        }
+
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+    }
+  }
+
+  // Responsive design
+  @media (max-width: 1024px) {
+    padding: 0 16px;
+    
+    .home-header-content {
+      .left-content .header-logo {
+        width: 160px;
+        height: 70px;
+      }
+      
+      .center-content {
+        gap: 4px;
+        
+        .menu-item {
+          padding: 8px 12px;
+          font-size: 14px;
+        }
+      }
+      
+      .right-content {
+        gap: 8px;
+        
+        .language-switch,
+        .FaceBook-btn,
+        .book-appointment-header,
+        .btn-manage-visible {
+          padding: 8px 12px;
+          font-size: 13px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    height: 80px;
+    padding: 0 12px;
+    
+    .home-header-content {
+      .left-content .header-logo {
+        width: 140px;
+        height: 60px;
+      }
+      
+      .center-content {
+        display: none; // Hide menu on mobile, show hamburger instead
+      }
+      
+      .right-content {
+        gap: 6px;
+        
+        .language-switch {
+          padding: 6px 8px;
+          font-size: 12px;
+        }
+        
+        .FaceBook-btn span,
+        .book-appointment-header span,
+        .btn-manage-visible span {
+          display: none; // Hide text on mobile, show only icons
+        }
+        
+        .FaceBook-btn,
+        .book-appointment-header,
+        .btn-manage-visible {
+          padding: 8px;
+          min-width: 36px;
+          justify-content: center;
+        }
+      }
+    }
+  }
+}
+
+/* Banner */
+.home-header-banner {
+  background: url("https://th.bing.com/th/id/R.1d03ac9516d0c6f8c687ce25d6ea4710?rik=9RNvlFA2xL6l3Q&riu=http%3a%2f%2fthietkenhakhoa.com.vn%2fimages%2fthiet-ke-nha-khoa-1.jpg&ehk=rBwqD3omexlMd1vlDeprAJ1azb88py8TLS1EJsRemng%3d&risl=&pid=ImgRaw&r=0") no-repeat center center;
+  background-size: cover;
+  /* fix căn đều */
+  background-attachment: fixed;
+  /* giữ ảnh cố định khi scroll */
+  height: 680px;
+  position: relative;
+
+  /* Overlay đều, không loang */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1;
+  }
+
+  .content-up {
+    position: relative;
+    z-index: 2;
+    height: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    .title1,
+    .title2 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: transparent;
+      background: linear-gradient(90deg, #00c6ff, #0072ff, #4facfe);
+      -webkit-background-clip: text;
+      background-size: 200% auto;
+      animation: shineText 4s linear infinite;
+      letter-spacing: 1px;
+
+      text-shadow:
+        0 0 6px rgba(255, 255, 255, 0.6),
+        0 2px 10px rgba(0, 0, 0, 0.5);
+    }
+
+
+    @keyframes shineText {
+      to {
+        background-position: 250% center;
+      }
+    }
+
+
+    @keyframes shineText {
+      to {
+        background-position: 200% center;
+      }
+    }
+
+    .search {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      padding: 12px 18px;
+      border-radius: 30px;
+      margin-top: 28px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+
+      i {
+        margin-right: 10px;
+        font-size: 18px;
+        color: #007bff;
+      }
+
+      input {
+        border: none;
+        outline: none;
+        font-size: 16px;
+        width: 360px;
+      }
+    }
+  }
+
+  .content-down {
+    height: 35%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 30px;
+    background: linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+
+    .options {
+      display: flex;
+      gap: 50px;
+
+      .option-child {
+        width: 140px;
+        text-align: center;
+        transition: transform 0.3s ease;
+
+        &:hover {
+          transform: translateY(-8px);
+        }
+
+        .icon-child {
+          width: 75px;
+          height: 75px;
+          border-radius: 50%;
+          background: white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin: 0 auto 10px;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+          i {
+            font-size: 30px;
+            color: #49bce2;
+          }
+        }
+
+        .text-child {
+          font-size: 18px;
+          font-weight: 600;
+          color: #333;
+          cursor: pointer;
+
+          &:hover {
+            color: #007bff;
+          }
+        }
+      }
+    }
+  }
+}

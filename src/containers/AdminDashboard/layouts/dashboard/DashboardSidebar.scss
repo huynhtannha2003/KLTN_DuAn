@@ -1,0 +1,165 @@
+/* Enhanced Sidebar Styles */
+.sidebar-enhanced {
+  .MuiDrawer-paper {
+    background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%) !important;
+    border-right: 1px solid #dee2e6 !important;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .simplebar-content {
+    background: transparent !important;
+  }
+
+  /* Logo section enhancement */
+  .logo-section {
+    padding: 24px 20px !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+  }
+
+  /* Navigation items */
+  .MuiList-root {
+    padding: 16px 0 !important;
+  }
+
+  .MuiListItemButton-root {
+    margin: 4px 8px !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    color: #5a6c7d !important;
+    font-weight: 500 !important;
+
+    &:hover {
+      background-color: rgba(116, 185, 255, 0.08) !important;
+      transform: translateX(4px) !important;
+      color: #74b9ff !important;
+    }
+
+    &.Mui-selected {
+      background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%) !important;
+      color: #ffffff !important;
+      box-shadow: 0 4px 12px rgba(116, 185, 255, 0.3) !important;
+      transform: translateX(4px) !important;
+
+      &:hover {
+        background: linear-gradient(135deg, #5a9cff 0%, #0770c7 100%) !important;
+        color: #ffffff !important;
+      }
+
+      .MuiListItemIcon-root {
+        color: #ffffff !important;
+      }
+    }
+  }
+
+  .MuiListItemIcon-root {
+    min-width: 40px !important;
+    color: inherit !important;
+    transition: all 0.3s ease !important;
+  }
+
+  .MuiListItemText-root {
+    .MuiTypography-root {
+      font-weight: inherit !important;
+      font-size: 14px !important;
+    }
+  }
+
+  /* Collapse animation */
+  .MuiCollapse-root {
+    .MuiList-root {
+      padding: 8px 0 !important;
+      background: rgba(116, 185, 255, 0.02) !important;
+      border-radius: 8px !important;
+      margin: 4px 8px !important;
+    }
+
+    .MuiListItemButton-root {
+      padding-left: 56px !important;
+      margin: 2px 8px !important;
+      font-size: 13px !important;
+
+      &:hover {
+        background-color: rgba(116, 185, 255, 0.1) !important;
+      }
+
+      &.Mui-selected {
+        background-color: rgba(116, 185, 255, 0.15) !important;
+        color: #74b9ff !important;
+        font-weight: 600 !important;
+      }
+    }
+  }
+
+  /* Active indicator dot */
+  .nav-item-active::before {
+    content: '';
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: block !important;
+  }
+
+  /* Scrollbar styling */
+  .simplebar-scrollbar::before {
+    background-color: rgba(116, 185, 255, 0.3) !important;
+    border-radius: 4px !important;
+  }
+
+  .simplebar-track.simplebar-vertical {
+    background-color: rgba(0, 0, 0, 0.05) !important;
+    border-radius: 4px !important;
+    width: 6px !important;
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 1200px) {
+  .sidebar-enhanced {
+    .MuiDrawer-paper {
+      width: 260px !important;
+    }
+
+    .MuiListItemButton-root {
+      padding: 10px 12px !important;
+      margin: 2px 6px !important;
+    }
+
+    .MuiListItemText-root {
+      .MuiTypography-root {
+        font-size: 13px !important;
+      }
+    }
+  }
+}
+
+/* Animation for menu items */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.sidebar-enhanced .MuiListItemButton-root {
+  animation: slideInLeft 0.3s ease-out;
+}
+
+.sidebar-enhanced .MuiListItemButton-root:nth-child(1) { animation-delay: 0.1s; }
+.sidebar-enhanced .MuiListItemButton-root:nth-child(2) { animation-delay: 0.2s; }
+.sidebar-enhanced .MuiListItemButton-root:nth-child(3) { animation-delay: 0.3s; }
+.sidebar-enhanced .MuiListItemButton-root:nth-child(4) { animation-delay: 0.4s; }
+.sidebar-enhanced .MuiListItemButton-root:nth-child(5) { animation-delay: 0.5s; }
+.sidebar-enhanced .MuiListItemButton-root:nth-child(6) { animation-delay: 0.6s; }
+.sidebar-enhanced .MuiListItemButton-root:nth-child(7) { animation-delay: 0.7s; }
